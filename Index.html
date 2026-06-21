@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUMBER</title>
+</head>
+<body>
+    <button onclick = "guess ()"> Guess the lucky number  </button > 
+        <p id="Results"></p>
+    <Script>
+    let secretNumber = 676;
+    function guess () {
+        let UserAnswer = prompt ("Guess a number Between 1 to 1000");
+        if (UserAnswer == secretNumber)
+    {
+
+    document.getElementById ('Results').innerHTML = "YOU GOT THE SECRET NUMBER!!";} else {
+        document.getElementById ('Results').innerHTML = " Try again the correct number was "+ secretNumber ;
+    }    
+    
+
+    }
+
+    
+
+    </Script>
+</body>
+</html>
